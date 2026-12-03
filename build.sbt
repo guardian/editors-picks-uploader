@@ -26,7 +26,7 @@ dependencyOverrides ++=  Seq(
   "com.fasterxml.jackson.core" % "jackson-annotations" % "2.18.11",
   "com.fasterxml.jackson.datatype" % "jackson-datatype-jdk8" % "2.18.11",
   "com.fasterxml.jackson.datatype" % "jackson-datatype-jsr310" % "2.18.11",
-  "com.fasterxml.jackson.dataformat"  % "jackson-dataformat-cbor" % "2.18.11"
+  "com.fasterxml.jackson.dataformat"  % "jackson-dataformat-cbor" % "2.18.12"
 )
 
 Universal / topLevelDirectory := None
